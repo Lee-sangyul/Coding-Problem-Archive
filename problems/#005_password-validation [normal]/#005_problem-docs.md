@@ -1,6 +1,6 @@
 # #005 비밀번호 검증 (Password Validation)
 
-**Difficulty: Normal | Language: Python, C | Score: 50**
+**Difficulty: Normal | Language: Python, C**
 
 ## 문제 설명
 
