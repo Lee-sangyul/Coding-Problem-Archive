@@ -1,6 +1,6 @@
 # #006 비밀번호 검증 (Password Validation)
 
-**Difficulty: Hard | Language: Python, C | Score: 100**
+**Difficulty: Hard | Language: Python, C**
 
 ## 문제 설명
 
